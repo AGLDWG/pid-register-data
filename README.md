@@ -33,7 +33,7 @@ Within the PID register indicated above, there are several child registers conta
 
 ## Creating PIDs
 
-PIDs for PID Registrations and Organisations redirect to AGLDWG-managed metadata in the AGLDWG's PID Register Knwoledge Graph. PIDs for Datasets and Definitional Items resolve to whatever resources PID registrants nominate. 
+PIDs for PID Registrations and Organisations redirect to AGLDWG-managed metadata in the AGLDWG's PID Register Knowledge Graph. PIDs for Datasets and Definitional Items resolve to whatever resources PID registrants nominate. 
 
 The AGLDWG creates PIDs according to its [Guidelines](https://www.linked.data.gov.au/guidelines). PIDs, once approved, are automatically enabled through extraction of redirect information from this catalogue and automated deployment to the PID Proxy server at `linked.data.gov.au`.
 
